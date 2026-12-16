@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maria Feliu | ARQ³</title>
+    <style>
+:root{--paper:#f5f1e8;--green:#263d32;--dark:#182b23;--gold:#ab9168;--muted:#59665d;--line:#cfc1aa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--green);font-family:Arial,Helvetica,sans-serif;line-height:1.75}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:5px}
+header{border-bottom:1px solid var(--line);padding:19px max(5vw,20px)}
+nav{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.logo{font:400 2rem Georgia,serif;letter-spacing:3px}
+.logo sup{font-size:.52em}
+.navlink{font-size:.88rem;border-bottom:1px solid var(--gold);padding-bottom:3px}
+main{max-width:1180px;margin:auto;padding:64px 32px 76px}
+.hero{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:44px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:52px}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.2}
+h1{font-size:clamp(3rem,7vw,5.6rem);letter-spacing:-.045em;margin:8px 0 16px}
+h2{font-size:clamp(1.9rem,3vw,2.7rem);margin:0 0 20px}
+h3{font-size:1.45rem;margin:0 0 12px}
+.role{font:400 1.35rem Georgia,serif;color:#53664f;margin:0 0 24px}
+.intro{max-width:610px;font-size:1.04rem;color:var(--muted)}
+.monogram{min-height:290px;display:grid;place-items:center;border:1px solid var(--gold);background:var(--green);color:var(--paper);position:relative}
+.monogram::before{content:"";position:absolute;inset:12px;border:1px solid #ad9168}
+.monogram span{font:400 5.2rem Georgia,serif;letter-spacing:.08em}
+.section{padding:42px 0;border-bottom:1px solid var(--line)}
+.bio{max-width:840px}
+.areas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.area{border:1px solid var(--line);border-top:3px solid var(--gold);padding:26px;background:#faf7ef}
+.area p{margin:0;color:var(--muted)}
+.project{border-left:3px solid var(--gold);padding:4px 0 4px 24px;max-width:850px}
+.project p{color:var(--muted)}
+.link{display:inline-block;border-bottom:1px solid var(--gold);padding-bottom:2px;font-weight:600}
+.tools{display:flex;flex-wrap:wrap;gap:9px;list-style:none;padding:0;margin:0}
+.tools li{border:1px solid var(--line);padding:8px 15px;background:#faf7ef;font-size:.92rem}
+.contact{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;background:var(--green);color:var(--paper);padding:32px;margin-top:42px}
+.contact h2{margin-bottom:8px}
+.contact p{margin:0}
+.button{display:inline-block;border:1px solid var(--gold);background:var(--paper);color:var(--green);font-weight:600;padding:11px 22px}
+.button:hover{background:#e2d5be}
+.other{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;padding-top:34px}
+footer{text-align:center;border-top:1px solid var(--line);padding:24px;color:var(--muted);font-size:.86rem}
+@media(max-width:720px){main{padding:42px 22px 50px}.hero{grid-template-columns:1fr;gap:24px}.monogram{min-height:180px}.monogram span{font-size:3.8rem}.areas{grid-template-columns:1fr}.section{padding:32px 0}.contact{padding:24px}}
+</style>
+</head>
+<body>
+    <header>
+        <nav aria-label="Navegació principal">
+            <a class="logo" href="index.html">ARQ<sup>3</sup></a>
+            <a class="navlink" href="index.html#equip">← Tornar a l'equip</a>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <div>
+                <h1>Maria Feliu</h1>
+                <p class="role">Disseny d&#x27;interiors i arquitectura d&#x27;espais</p>
+                <p class="intro">Transformar interiors perquè siguin funcionals, equilibrats i coherents amb la vida quotidiana de les persones que els habiten.</p>
+            </div>
+            <div class="monogram" aria-hidden="true"><span>MF</span></div>
+        </section>
+
+        <section class="section bio">
+            <h2>Trajectòria i enfocament</h2>
+            <p>Maria desenvolupa les propostes d&#x27;interiorisme i reforma d&#x27;espais dins d&#x27;ARQ³. El seu treball integra distribució, ergonomia, llum i selecció de materials per definir interiors que responguin tant a les necessitats funcionals com a la identitat arquitectònica de cada projecte.</p>
+            <p>El seu procés parteix de la documentació i l&#x27;amidament de l&#x27;espai existent. Combina modelatge tridimensional amb visualització assistida per IA, i contrasta les alternatives amb criteris de dimensions, circulació i viabilitat constructiva.</p>
+        </section>
+
+        <section class="section">
+            <h2>Àrees d'especialització</h2>
+            <div class="areas">
+                <article class="area"><h3>Interiorisme i reforma</h3><p>Redistribució, mobiliari, acabats i optimització de l&#x27;espai.</p></article>
+<article class="area"><h3>Materialitat i il·luminació</h3><p>Selecció de paviments, revestiments i estratègies de llum.</p></article>
+<article class="area"><h3>Visualització arquitectònica</h3><p>Fotogrametria, models tridimensionals i estudis d&#x27;alternatives amb IA.</p></article>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Projecte destacat</h2>
+            <article class="project">
+                <h3>Reforma d&#x27;un vestidor — M4</h3>
+                <p>Modelatge fotogramètric de l&#x27;espai i estudi de tres alternatives: vestidor minimalista, vestidor elegant i transformació en despatx.</p>
+                <a class="link" href="index.html#projectes">Veure els projectes →</a>
+            </article>
+        </section>
+
+        <section class="section">
+            <h2>Eines professionals de l'àrea</h2>
+            <ul class="tools"><li>AutoCAD</li><li>Revit</li><li>Agisoft Metashape</li><li>Sketchfab</li><li>Google Colab</li></ul>
+        </section>
+
+        <section class="contact">
+            <div>
+                <h2>Contacte professional</h2>
+                <p>Estudi tècnic d'arquitectura ARQ³</p>
+            </div>
+            <a class="button" href="index.html#contacte">Contacta amb l'estudi</a>
+        </section>
+
+        <nav class="other" aria-label="Altres membres de l'equip">
+            <a class="link" href="ares.html">← Ares Teixidó</a>
+            <a class="link" href="blau.html">Blau Planes →</a>
+        </nav>
+    </main>
+    <footer>ARQ³ · Estudi tècnic d'arquitectura · 2026</footer>
+</body>
+</html>
