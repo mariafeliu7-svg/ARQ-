@@ -247,18 +247,19 @@ header {
     font-size: 13px;
 }
 
+
 /* VISORS 3D SKETCHFAB */
 .marc-model {
     padding: 0;
     overflow: hidden;
     height: 500px;
     min-height: 500px;
+    display: block;
 }
 
 .marc-model .sketchfab-embed-wrapper {
     width: 100%;
     height: 100%;
-    flex: 1;
 }
 
 .marc-model .sketchfab-embed-wrapper iframe {
