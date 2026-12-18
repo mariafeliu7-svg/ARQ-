@@ -228,6 +228,7 @@ header {
     margin-bottom: 18px;
 }
 
+
 .marc-model,
 .marc-contingut {
     background-color: #344c40;
@@ -243,30 +244,26 @@ header {
     color: var(--beix);
 }
 
-.marc-model span {
-    font-size: 13px;
-}
-
-
-/* VISORS 3D SKETCHFAB */
+/* VISOR 3D SKETCHFAB */
 .marc-model {
     padding: 0;
-    overflow: hidden;
     height: 500px;
     min-height: 500px;
     display: block;
+    overflow: hidden;
 }
 
 .marc-model .sketchfab-embed-wrapper {
     width: 100%;
     height: 100%;
+    display: block;
 }
 
 .marc-model .sketchfab-embed-wrapper iframe {
     width: 100%;
     height: 100%;
     display: block;
-    border: none;
+    border: 0;
 }
 
 .galeria {
