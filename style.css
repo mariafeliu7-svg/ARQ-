@@ -1181,3 +1181,5 @@ a:focus-visible,
     outline: 2px solid var(--marro);
     outline-offset: 4px;
 }
+
+body { border-top: 12px solid red !important; }
