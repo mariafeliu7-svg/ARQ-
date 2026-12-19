@@ -1,143 +1,419 @@
+
 <!DOCTYPE html>
 <html lang="ca">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="ARQ³, estudi tècnic d'arquitectura. Disseny, representació 3D i anàlisi tècnica.">
+
     <title>ARQ³ | Estudi d'arquitectura</title>
+
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-    <!-- CAPÇALERA I MENÚ -->
-    <header>
-        <nav class="navbar">
-            <a href="index.html" class="logo">ARQ<sup>3</sup></a>
+<!-- =====================================
+     CAPÇALERA
+===================================== -->
 
-            <div class="menu">
-                <a href="#inici">Inici</a>
-                <a href="#estudi">L'estudi</a>
-                <a href="#projectes">Projectes</a>
-                <a href="#equip">Equip</a>
-                <a href="#contacte">Contacte</a>
-            </div>
-        </nav>
-    </header>
+<header>
+    <nav class="navbar">
 
-    <main>
+        <a href="#inici" class="logo">
+            ARQ<sup>3</sup>
+        </a>
 
-        <!-- INICI -->
-        <section id="inici" class="hero">
-            <p class="etiqueta">ESTUDI TÈCNIC D'ARQUITECTURA</p>
+        <div class="menu">
+            <a href="#inici">Inici</a>
+            <a href="#estudi">L'estudi</a>
+            <a href="#projectes">Projectes</a>
+            <a href="#equip">Equip</a>
+            <a href="#contacte">Contacte</a>
+        </div>
 
-            <h1>Imaginem espais.<br>
-                Construïm possibilitats.</h1>
+        <span class="nav-caption">ESTUDI D'ARQUITECTURA · 2026</span>
 
-            <p class="introduccio">
-                Som ARQ³, un estudi tècnic que combina creativitat,
-                innovació i rigor tècnic per donar forma a nous espais.
-            </p>
+    </nav>
+</header>
 
-            <a href="#projectes" class="boto">Descobreix els projectes</a>
 
-            <p class="numero">ARQ³ — ESTUDI 2026</p>
-        </section>
+<main>
 
-        <!-- ESTUDI I SERVEIS -->
-        <section id="estudi" class="seccio">
-            <p class="etiqueta">01 / QUI SOM</p>
-            <h2>Un estudi, tres dimensions.</h2>
+<!-- =====================================
+     01 / INICI
+===================================== -->
 
+<section id="inici" class="hero">
+
+    <div class="hero-content">
+
+        <p class="etiqueta">
+            ESTUDI TÈCNIC D'ARQUITECTURA
+        </p>
+
+        <h1>
+            Imaginem espais.<br>
+            <span>Construïm possibilitats.</span>
+        </h1>
+
+        <p class="introduccio">
+            Som ARQ³, un estudi tècnic que combina creativitat,
+            innovació i rigor tècnic per donar forma a nous espais.
+        </p>
+
+        <a href="#projectes" class="boto">
+            Descobreix els projectes
+            <span>↗</span>
+        </a>
+
+        <p class="numero">
+            ARQ³ — ESTUDI 2026
+        </p>
+
+    </div>
+
+    <!-- DIBUIX TÈCNIC DECORATIU -->
+
+    <div class="hero-dibuix">
+
+        <svg viewBox="0 0 600 600"
+             xmlns="http://www.w3.org/2000/svg">
+
+            <g fill="none"
+               stroke="#e9e2d2"
+               stroke-width="1">
+
+                <rect x="95" y="95" width="370" height="370"/>
+
+                <rect x="145" y="145" width="270" height="270"/>
+
+                <path d="M95 250 H465"/>
+                <path d="M250 95 V465"/>
+                <path d="M145 145 L415 415"/>
+                <path d="M415 145 L145 415"/>
+
+                <circle cx="280" cy="280" r="115"/>
+
+                <path d="M280 35 V565"/>
+                <path d="M35 280 H565"/>
+
+                <path d="M80 80 L480 480"/>
+                <path d="M480 80 L80 480"/>
+
+            </g>
+
+            <g fill="#c4b397" font-size="10"
+               font-family="Arial">
+
+                <text x="100" y="80">01 / PLAN</text>
+                <text x="420" y="490">ARQ³</text>
+                <text x="275" y="25">N</text>
+
+            </g>
+
+        </svg>
+
+        <span class="dibuix-caption">
+            FIG. 01 — ESTUDI I GEOMETRIA
+        </span>
+
+    </div>
+
+    <div class="hero-bottom">
+        <span>ARQUITECTURA · DISSENY · TÈCNICA</span>
+        <span>01 — 05</span>
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     02 / L'ESTUDI
+===================================== -->
+
+<section id="estudi" class="seccio estudi">
+
+    <div class="section-top">
+        <p class="etiqueta">01 / QUI SOM</p>
+        <span class="section-reference">ARQ³ — ESTUDI</span>
+    </div>
+
+    <div class="estudi-grid">
+
+        <div>
+            <h2>
+                Un estudi,<br>
+                <span>tres dimensions.</span>
+            </h2>
+        </div>
+
+        <div>
             <p class="text-seccio">
                 A ARQ³ entenem l'arquitectura com un procés que uneix
                 disseny, tècnica i sostenibilitat. Treballem per crear
                 solucions funcionals, coherents i adaptades a cada projecte.
             </p>
 
-            <div class="serveis">
-                <article class="targeta">
-                    <span>01</span>
-                    <h3>Disseny arquitectònic</h3>
-                    <p>Concepció i desenvolupament d'espais funcionals i estètics.</p>
-                </article>
+            <span class="petita-linia">
+                PENSAR · DISSENYAR · CONSTRUIR
+            </span>
+        </div>
 
-                <article class="targeta">
-                    <span>02</span>
-                    <h3>Representació 3D</h3>
-                    <p>Modelatge tridimensional i visualització de projectes.</p>
-                </article>
+    </div>
 
-                <article class="targeta">
-                    <span>03</span>
-                    <h3>Anàlisi tècnica</h3>
-                    <p>Estudi de dades, materials i solucions constructives.</p>
-                </article>
+    <div class="serveis">
+
+        <article class="targeta">
+            <span>01 / DISSENY</span>
+
+            <div class="targeta-icon">
+                <svg viewBox="0 0 60 60">
+                    <path d="M8 48 L48 8 L52 12 L12 52 Z"/>
+                    <path d="M8 48 L12 52"/>
+                    <path d="M18 42 L23 47"/>
+                    <path d="M28 32 L33 37"/>
+                    <path d="M38 22 L43 27"/>
+                </svg>
             </div>
-        </section>
 
-      <!-- PROJECTES -->
+            <h3>Disseny arquitectònic</h3>
+
+            <p>
+                Concepció i desenvolupament d'espais funcionals i estètics.
+            </p>
+        </article>
+
+
+        <article class="targeta">
+            <span>02 / MODELATGE</span>
+
+            <div class="targeta-icon">
+                <svg viewBox="0 0 60 60">
+                    <path d="M30 5 L53 18 L30 31 L7 18 Z"/>
+                    <path d="M7 18 V43 L30 56 L53 43 V18"/>
+                    <path d="M30 31 V56"/>
+                    <path d="M7 31 L30 44 L53 31"/>
+                </svg>
+            </div>
+
+            <h3>Representació 3D</h3>
+
+            <p>
+                Modelatge tridimensional i visualització de projectes.
+            </p>
+        </article>
+
+
+        <article class="targeta">
+            <span>03 / ANÀLISI</span>
+
+            <div class="targeta-icon">
+                <svg viewBox="0 0 60 60">
+                    <path d="M8 52 H53"/>
+                    <path d="M12 52 V32 H22 V52"/>
+                    <path d="M27 52 V19 H37 V52"/>
+                    <path d="M42 52 V8 H52 V52"/>
+                </svg>
+            </div>
+
+            <h3>Anàlisi tècnica</h3>
+
+            <p>
+                Estudi de dades, materials i solucions constructives.
+            </p>
+        </article>
+
+    </div>
+
+    <div class="estudi-footer">
+        <span>ARQ³ — METODOLOGIA DE TREBALL</span>
+        <span>DES DE LA IDEA FINS A LA REPRESENTACIÓ</span>
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     03 / PROJECTES
+===================================== -->
+
 <section id="projectes" class="seccio seccio-fosca">
-    <p class="etiqueta">02 / PORTFOLI</p>
-    <h2>Els nostres projectes.</h2>
 
-   <!-- ENCÀRREC EXTERIOR -->
-<article class="projecte">
-    <div class="projecte-capcalera">
-        <span>ENCÀRREC 01</span>
-        <h3>Projecte exterior</h3>
+    <div class="section-top">
+        <p class="etiqueta">02 / PORTFOLI</p>
+        <span class="section-reference">PROJECTES 2026</span>
     </div>
 
-    <p>
-        Desenvolupament de dos models tridimensionals
-        d'exterior mitjançant tècniques de fotogrametria.
-    </p>
+    <div class="projectes-intro">
 
-    <h4>Model 3D exterior 01 — Blau Planes</h4>
-   <div class="marc-model">
-    <div class="sketchfab-embed-wrapper">
-        <iframe
-            title="M3. Encàrrec Exterior 3D BANC"
-            src="https://sketchfab.com/models/f94861d310ab4f4183effea1303f7c3b/embed"
-            frameborder="0"
-            allowfullscreen
-            allow="autoplay; fullscreen; xr-spatial-tracking">
-        </iframe>
-    </div>
-</div>
+        <h2>
+            Els nostres<br>
+            <span>projectes.</span>
+        </h2>
 
-    <h4>Anàlisi de dades 01 — Blau Planes</h4>
-    <div class="marc-contingut">
-        Aquí incorporarem els gràfics interactius.
+        <p>
+            Una selecció de treballs que exploren la relació entre
+            arquitectura, tecnologia, representació i anàlisi de dades.
+        </p>
+
     </div>
 
-    <a href="https://colab.research.google.com/drive/14QCBTCi4hVg-mKThNYp0Gqp-AF6xAlSe?usp=sharing" class="enllac" target="_blank">Consultar Google Colab →</a>
 
-    <h4>Model 3D exterior 02 — Ares Teixidó</h4>
-    <div class="marc-model">
-           <div class="sketchfab-embed-wrapper">
-        <iframe
-            title="M3_Encàrrec exterior 3D (pou)"
-            src="https://sketchfab.com/models/5437d906732f40c0a5e16f4d42f44a22/embed"
-            frameborder="0"
-            allowfullscreen
-            allow="autoplay; fullscreen; xr-spatial-tracking">
-        </iframe>
-    </div>
-</div>
+    <!-- ENCARREC 01 -->
 
-    <h4>Anàlisi de dades 02 — Ares Teixidó</h4>
-    <div class="marc-contingut">
-        Aquí incorporarem els gràfics interactius.
-    </div>
-
-      <a href="https://colab.research.google.com/drive/1c9A7dNmT_8PQRne7jEt1mVcH59BzUu3Z?usp=sharing" class="enllac" target="_blank">Consultar Google Colab →</a>
-    
-</article>
-    <!-- ENCÀRREC INTERIOR -->
     <article class="projecte">
+
         <div class="projecte-capcalera">
-            <span>ENCÀRREC 02</span>
+
+            <span>ENCÀRREC 01 / EXTERIOR</span>
+
+            <h3>Projecte exterior</h3>
+
+            <p class="projecte-descripcio">
+                Fotogrametria · Modelatge tridimensional · Anàlisi de dades
+            </p>
+
+        </div>
+
+        <p>
+            Desenvolupament de dos models tridimensionals
+            d'exterior mitjançant tècniques de fotogrametria.
+        </p>
+
+
+        <!-- MODEL 01 -->
+
+        <div class="projecte-bloc">
+
+            <div class="bloc-titol">
+                <span>01.01</span>
+                <h4>Model 3D exterior 01 — Blau Planes</h4>
+            </div>
+
+            <div class="marc-model">
+
+                <div class="sketchfab-embed-wrapper">
+
+                    <iframe
+                        title="M3. Encàrrec Exterior 3D BANC"
+                        src="https://sketchfab.com/models/f94861d310ab4f4183effea1303f7c3b/embed"
+                        allowfullscreen
+                        allow="autoplay; fullscreen; xr-spatial-tracking">
+                    </iframe>
+
+                </div>
+
+            </div>
+
+            <span class="peu-imatge">
+                MODEL TRIDIMENSIONAL / BLAU PLANES
+            </span>
+
+        </div>
+
+
+        <!-- ANALISI 01 -->
+
+        <div class="projecte-bloc">
+
+            <div class="bloc-titol">
+                <span>01.02</span>
+                <h4>Anàlisi de dades 01 — Blau Planes</h4>
+            </div>
+
+            <div class="marc-contingut">
+                <span class="contingut-numero">DATA / 001</span>
+                <p>Aquí incorporarem els gràfics interactius.</p>
+            </div>
+
+            <a href="https://colab.research.google.com/drive/14QCBTCi4hVg-mKThNYp0Gqp-AF6xAlSe?usp=sharing"
+               class="enllac"
+               target="_blank"
+               rel="noopener noreferrer">
+                Consultar Google Colab ↗
+            </a>
+
+        </div>
+
+
+        <!-- MODEL 02 -->
+
+        <div class="projecte-bloc">
+
+            <div class="bloc-titol">
+                <span>01.03</span>
+                <h4>Model 3D exterior 02 — Ares Teixidó</h4>
+            </div>
+
+            <div class="marc-model">
+
+                <div class="sketchfab-embed-wrapper">
+
+                    <iframe
+                        title="M3 Encàrrec exterior 3D Pou"
+                        src="https://sketchfab.com/models/5437d906732f40c0a5e16f4d42f44a22/embed"
+                        allowfullscreen
+                        allow="autoplay; fullscreen; xr-spatial-tracking">
+                    </iframe>
+
+                </div>
+
+            </div>
+
+            <span class="peu-imatge">
+                MODEL TRIDIMENSIONAL / ARES TEIXIDÓ
+            </span>
+
+        </div>
+
+
+        <!-- ANALISI 02 -->
+
+        <div class="projecte-bloc">
+
+            <div class="bloc-titol">
+                <span>01.04</span>
+                <h4>Anàlisi de dades 02 — Ares Teixidó</h4>
+            </div>
+
+            <div class="marc-contingut">
+                <span class="contingut-numero">DATA / 002</span>
+                <p>Aquí incorporarem els gràfics interactius.</p>
+            </div>
+
+            <a href="https://colab.research.google.com/drive/1c9A7dNmT_8PQRne7jEt1mVcH59BzUu3Z?usp=sharing"
+               class="enllac"
+               target="_blank"
+               rel="noopener noreferrer">
+                Consultar Google Colab ↗
+            </a>
+
+        </div>
+
+    </article>
+
+
+    <!-- ENCARREC 02 -->
+
+    <article class="projecte">
+
+        <div class="projecte-capcalera">
+
+            <span>ENCÀRREC 02 / INTERIOR</span>
+
             <h3>Projecte interior</h3>
+
+            <p class="projecte-descripcio">
+                Interiorisme · Fotogrametria · Intel·ligència artificial
+            </p>
+
         </div>
 
         <p>
@@ -146,49 +422,133 @@
             característiques arquitectòniques.
         </p>
 
-        <h4>Model 3D interior — Maria Feliu</h4>
-        <div class="marc-model">
-           <div class="sketchfab-embed-wrapper">
-        <iframe
-            title="M3_Encàrrec exterior 3D (pou)"
-            src="https://sketchfab.com/models/254f8a32998143318b4944560338125d/embed"> </iframe> <p style="font-size: 13px; font-weight: normal; margin: 5px; color: #4A4A4A;"> <a 
-            frameborder="0"
-            allowfullscreen
-            allow="autoplay; fullscreen; xr-spatial-tracking">
-        </iframe>
-    </div>
-</div>
 
-        <h4>Visualització de dades</h4>
-        <div class="marc-contingut">
-            Aquí incorporarem els gràfics interactius.
+        <!-- MODEL INTERIOR -->
+
+        <div class="projecte-bloc">
+
+            <div class="bloc-titol">
+                <span>02.01</span>
+                <h4>Model 3D interior — Maria Feliu</h4>
+            </div>
+
+            <div class="marc-model">
+
+                <div class="sketchfab-embed-wrapper">
+
+                    <iframe
+                        title="Model 3D interior"
+                        src="https://sketchfab.com/models/254f8a32998143318b4944560338125d/embed"
+                        allowfullscreen
+                        allow="autoplay; fullscreen; xr-spatial-tracking">
+                    </iframe>
+
+                </div>
+
+            </div>
+
         </div>
-<h4>Estat original del vestidor</h4>
 
-<img src="original-vestidor-3 (1).jpg"
-     alt="Fotografies originals del vestidor"
-     style="width: 100%; height: auto; display: block; margin-bottom: 30px;">
-       <h4>Propostes amb intel·ligència artificial</h4>
-<div class="galeria">
-    <div class="imatge-pendent" style="height: auto;">
-        <img src="proposta-ia-01.png.png" alt="Proposta IA 01" style="width: 100%; height: auto; display: block;">
+
+        <!-- VISUALITZACIO -->
+
+        <div class="projecte-bloc">
+
+            <div class="bloc-titol">
+                <span>02.02</span>
+                <h4>Visualització de dades</h4>
+            </div>
+
+            <div class="marc-contingut">
+                <span class="contingut-numero">DATA / 003</span>
+                <p>Aquí incorporarem els gràfics interactius.</p>
+            </div>
+
+        </div>
+
+
+        <!-- ESTAT ORIGINAL -->
+
+        <div class="projecte-bloc">
+
+            <div class="bloc-titol">
+                <span>02.03</span>
+                <h4>Estat original del vestidor</h4>
+            </div>
+
+            <img
+                src="original-vestidor-3 (1).jpg"
+                alt="Fotografies originals del vestidor"
+                class="imatge-projecte">
+
+        </div>
+
+
+        <!-- PROPOSTES IA -->
+
+        <div class="projecte-bloc">
+
+            <div class="bloc-titol">
+                <span>02.04</span>
+                <h4>Propostes amb intel·ligència artificial</h4>
+            </div>
+
+            <div class="galeria">
+
+                <figure>
+                    <img src="proposta-ia-01.png.png"
+                         alt="Proposta d'interiorisme amb intel·ligència artificial 01">
+                    <figcaption>PROPOSTA 01</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="proposta-ia-02.png.png"
+                         alt="Proposta d'interiorisme amb intel·ligència artificial 02">
+                    <figcaption>PROPOSTA 02</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="proposta-ia-03.png.png"
+                         alt="Proposta d'interiorisme amb intel·ligència artificial 03">
+                    <figcaption>PROPOSTA 03</figcaption>
+                </figure>
+
+            </div>
+
+            <a href="https://colab.research.google.com/drive/1kqYo65VuZAiBdjwEtW4oE-C28Ycl5Tq8?usp=sharing"
+               class="enllac"
+               target="_blank"
+               rel="noopener noreferrer">
+                Consultar Google Colab ↗
+            </a>
+
+        </div>
+
+    </article>
+
+    <div class="portfolio-footer">
+        <span>ARQ³ / PORTFOLI</span>
+        <span>FI DEL RECORREGUT — 2026</span>
     </div>
 
-    <div class="imatge-pendent" style="height: auto;">
-        <img src="proposta-ia-02.png.png" alt="Proposta IA 02" style="width: 100%; height: auto; display: block;">
+</section>
+
+
+<!-- =====================================
+     04 / EQUIP
+===================================== -->
+
+<section id="equip" class="seccio equip">
+
+    <div class="section-top">
+        <p class="etiqueta">03 / EL NOSTRE EQUIP</p>
+        <span class="section-reference">LES PERSONES DARRERE LES IDEES</span>
     </div>
 
-    <div class="imatge-pendent" style="height: auto;">
-        <img src="proposta-ia-03.png.png" alt="Proposta IA 03" style="width: 100%; height: auto; display: block;">
-    </div>
-</div>
-
-       <a href="https://colab.research.google.com/drive/1kqYo65VuZAiBdjwEtW4oE-C28Ycl5Tq8?usp=sharing" class="enllac" target="_blank">Consultar Google Colab →</a>
-
-<!-- EQUIP -->
-<section id="equip" class="seccio">
-    <p class="etiqueta">03 / EL NOSTRE EQUIP</p>
-    <h2>Les persones darrere les idees.</h2>
+    <h2>
+        Tres mirades.<br>
+        <span>Una mateixa visió.</span>
+    </h2>
 
     <p class="text-seccio">
         Som un equip de tres futures arquitectes tècniques
@@ -198,68 +558,169 @@
         oferir solucions innovadores i funcionals.
     </p>
 
-    <div class="serveis">
+    <div class="serveis equip-targetes">
 
-        <article class="targeta">
+        <article class="targeta equip-card">
+
             <span>MEMBRE 01</span>
+
+            <div class="equip-numero">01</div>
+
             <h3>Blau Planes</h3>
-            <p>Disseny arquitectònic i modelatge 3D exterior</p>
-            <a href="blau.html" class="boto">Veure perfil →</a>
+
+            <p>
+                Disseny arquitectònic i modelatge 3D exterior
+            </p>
+
+            <a href="blau.html" class="boto">
+                Veure perfil ↗
+            </a>
+
         </article>
 
-        <article class="targeta">
+
+        <article class="targeta equip-card">
+
             <span>MEMBRE 02</span>
+
+            <div class="equip-numero">02</div>
+
             <h3>Ares Teixidó</h3>
-            <p>Rehabilitació i eficiència energètica</p>
-            <a href="ares.html" class="boto">Veure perfil →</a>
+
+            <p>
+                Rehabilitació i eficiència energètica
+            </p>
+
+            <a href="ares.html" class="boto">
+                Veure perfil ↗
+            </a>
+
         </article>
 
-        <article class="targeta">
+
+        <article class="targeta equip-card">
+
             <span>MEMBRE 03</span>
+
+            <div class="equip-numero">03</div>
+
             <h3>Maria Feliu</h3>
-            <p>Disseny d'interiors i modelatge 3D interior</p>
-            <a href="maria.html" class="boto">Veure perfil →</a>
+
+            <p>
+                Disseny d'interiors i modelatge 3D interior
+            </p>
+
+            <a href="maria.html" class="boto">
+                Veure perfil ↗
+            </a>
+
         </article>
 
     </div>
+
 </section>
-      <!-- CONTACTE -->
+
+
+<!-- =====================================
+     05 / CONTACTE
+===================================== -->
+
 <section id="contacte" class="contacte">
-    <p class="etiqueta">04 / CONTACTE</p>
-    <h2>Parlem del teu pròxim projecte.</h2>
 
-    <p>
-        Tens una idea o un projecte entre mans?
-        Ens agradarà conèixer-lo.
-    </p>
+    <div class="section-top">
+        <p class="etiqueta">04 / CONTACTE</p>
+        <span class="section-reference">PARLEM?</span>
+    </div>
 
-    <div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center; margin-top: 40px;">
+    <div class="contacte-grid">
 
-        <div style="flex: 1; min-width: 280px; text-align: left;">
+        <div class="contacte-info">
 
-            <h3>Contacta amb nosaltres</h3>
+            <h2>
+                Parlem del teu<br>
+                pròxim projecte.
+            </h2>
 
-            <p><strong>Correu electrònic</strong></p>
-            <p>hola@arq3estudi.cat</p>
+            <p>
+                Tens una idea o un projecte entre mans?
+                Ens agradarà conèixer-lo.
+            </p>
 
-            <p><strong>Telèfon</strong></p>
-            <p>+34 973 214 368</p>
+            <div class="dades-contacte">
 
-            <p><strong>Adreça</strong></p>
-            <p>Rambla de Ferran, 32</p>
-            <p>25007 Lleida, Catalunya</p>
+                <div>
+                    <span>01 / CORREU ELECTRÒNIC</span>
+                    <p>
+                        <a href="mailto:hola@arq3estudi.cat">
+                            hola@arq3estudi.cat
+                        </a>
+                    </p>
+                </div>
+
+                <div>
+                    <span>02 / TELÈFON</span>
+                    <p>
+                        <a href="tel:+34973214368">
+                            +34 973 214 368
+                        </a>
+                    </p>
+                </div>
+
+                <div>
+                    <span>03 / ADREÇA</span>
+                    <p>
+                        Rambla de Ferran, 32<br>
+                        25007 Lleida, Catalunya
+                    </p>
+                </div>
+
+            </div>
 
             <a href="mailto:hola@arq3estudi.cat" class="boto">
-                Escriu-nos
+                Escriu-nos ↗
             </a>
 
         </div>
 
-        <div style="flex: 1; min-width: 280px;">
-           <img src="facana-arq3.webp"
-                 alt="Façana de l'estudi ARQ3"
-                 style="width: 100%; height: auto; display: block;">
+
+        <div class="contacte-imatge">
+
+            <img
+                src="facana-arq3.webp"
+                alt="Façana de l'estudi ARQ3">
+
+            <span>
+                ARQ³ — ESPAI I ARQUITECTURA
+            </span>
+
         </div>
 
     </div>
+
 </section>
+
+</main>
+
+
+<!-- =====================================
+     PEU DE PAGINA
+===================================== -->
+
+<footer>
+
+    <a href="#inici" class="logo">
+        ARQ<sup>3</sup>
+    </a>
+
+    <p>
+        ESTUDI TÈCNIC D'ARQUITECTURA · 2026
+    </p>
+
+    <a href="#inici" class="footer-top">
+        TORNAR A L'INICI ↑
+    </a>
+
+</footer>
+
+</body>
+</html>
