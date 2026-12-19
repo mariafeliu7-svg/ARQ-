@@ -1,6 +1,5 @@
 /* =========================================================
-   ARQ³ — IDENTITAT VISUAL (versió refinada)
-   Mateixa paleta i contingut; més aire, més delicadesa.
+   ARQ³ — IDENTITAT VISUAL
 ========================================================= */
 
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap');
@@ -296,7 +295,7 @@ header {
 .hero-dibuix svg {
     width: 100%;
     display: block;
-    opacity: .7;
+    opacity: .92;
 }
 
 .dibuix-caption {
